@@ -1,2 +1,0 @@
-![Activity Diagram for Form submission](http://imgur.com/9x2YhZd)
-This is the activity diagram for a user to submit the form requesting access to MyZou.  The first thing that the program checks is that the user has a FERPA score over 85% before being able to access the form.  Next the form is pre-filled with bio data obtained from the user's profile.  Finally after the user finished filling out the form the program makes sure the form is entirely filled out.  If so then the form is submitted to SiS staff, if not an error is returned indicating that the form is not complete.
