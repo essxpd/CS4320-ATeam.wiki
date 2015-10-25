@@ -14,7 +14,7 @@
 * Reviewed Title Page, Table of Contents, Formatting, Changelog, Glossary, and Introduction
 
 **Cody McCarson**
-* Authored Wiki landing page and Exercise 2 page
+* Wiki pages author
 * Authored General Functional/Non-Functional Requirements
 * Reviewed System Requirements
 
