@@ -33,7 +33,7 @@
 * [Receiving and Signing the Form](#) - By Chris Yaeger, Reviewed By Cody McCarson
 
 ###Activity Diagrams
-* [Form Submission and Checking FERPA Score](#) - By Jeremy Evers, Reviewed By ____
+* [Form Submission and Checking FERPA Score](#) - By Jeremy Evers, Reviewed By Evan Schaffer
 * [Database Query, Pushing and Pulling Data](#) - By Mitchell Battles, Reviewed by Jeremy Evers
 * [Login](#) - By Evan Schaffer, Reviewed By Chris Yaeger
 * [Account Creation](#) - By Cody McCarson, Reviewed by _____
