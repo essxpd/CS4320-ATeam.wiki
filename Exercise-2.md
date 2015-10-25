@@ -29,7 +29,7 @@
 ##System Design: Links and Responsibilities
 
 ###Use Case Diagrams
-* [Use Case](#) - by Martha Weilert, Reviewed By ___
+* [Use Case](#) - by Martha Weilert, Reviewed By Cody McCarson
 
 ###Sequence Diagrams
 * [Database Query](#) - By Martha Weilert, Reviewed By ____
