@@ -37,7 +37,7 @@
 
 ###Activity Diagrams
 * [Form Submission and Checking FERPA Score](#) - By Jeremy Evers, Reviewed By Evan Schaffer
-* [MongoDB pushes and pulls](https://github.com/essxpd/CS4320-ATeam/wiki/Mongo-Interaction-with-PHP)(#) - By Mitchell Battles, Reviewed by Jeremy Evers
+* [MongoDB pushes and pulls](https://github.com/essxpd/CS4320-ATeam/wiki/Mongo-Interaction-with-PHP) - By Mitchell Battles, Reviewed by Jeremy Evers
 * [Login](#) - By Evan Schaffer, Reviewed By Chris Yaeger
 * [Account Creation](#) - By Cody McCarson, Reviewed by _____
 
