@@ -26,7 +26,7 @@
 * Authored Title Page, Table of Contents, Formatting, Changelog, Glossary, and Introduction
 * Reviewed Users section
 
-##System Design
+##System Design: Links and Responsibilities
 
 ###Sequence Diagrams
 * [Database Query](#) - By Martha Weilert, Reviewed By ____
