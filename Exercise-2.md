@@ -32,7 +32,6 @@
 * [Use Case](https://github.com/essxpd/CS4320-ATeam/wiki/Use-Case-Diagram) - by Martha Weilert, Reviewed By Cody McCarson
 
 ###Sequence Diagrams
-* [Database Query](#) - By Martha Weilert, Reviewed By ____
 * [Receiving Form](https://github.com/essxpd/CS4320-ATeam/wiki/Sequence-Diagram-of-Requesting-a-PDF-of-a-Submitted-Form) - By Chris Yaeger, Reviewed By Cody McCarson
 
 ###Activity Diagrams
