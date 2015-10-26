@@ -29,3 +29,7 @@ FERPA scores will be kept in the database and will be checked before a request c
 
 **Evan Schaffer**
 * Frontend Developer
+
+### Table of Contents
+
+1. [Exercise 2](https://github.com/essxpd/CS4320-ATeam/wiki/Exercise-2)
