@@ -1,1 +1,1 @@
-![Login](http://imgur.com/zAftZQO)
+![Login](http://i.imgur.com/zAftZQO.png)
