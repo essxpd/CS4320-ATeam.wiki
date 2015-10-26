@@ -33,7 +33,7 @@
 
 ###Sequence Diagrams
 * [Database Query](#) - By Martha Weilert, Reviewed By ____
-* [Receiving and Signing the Form](#) - By Chris Yaeger, Reviewed By Cody McCarson
+* [Receiving Form](https://github.com/essxpd/CS4320-ATeam/wiki/Sequence-Diagram-of-Requesting-a-PDF-of-a-Submitted-Form) - By Chris Yaeger, Reviewed By Cody McCarson
 
 ###Activity Diagrams
 * [Form Submission and Checking FERPA Score](https://github.com/essxpd/CS4320-ATeam/wiki/Activity-Diagram-for-Form-Submission) - By Jeremy Evers, Reviewed By Evan Schaffer
