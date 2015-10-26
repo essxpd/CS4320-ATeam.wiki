@@ -42,4 +42,4 @@
 * [Account Creation](#) - By Cody McCarson, Reviewed by Martha Weilert
 
 ###Entity Relationship Diagrams
-* [Users](#) - By Chris Yaeger, Reviewed By _____
+* [Users](#) - By Chris Yaeger, Reviewed By Mitchell Battles
