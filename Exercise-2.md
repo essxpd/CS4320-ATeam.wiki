@@ -42,4 +42,4 @@
 * [Account Creation](https://github.com/essxpd/CS4320-ATeam/wiki/Account-Creation-Activity-Diagram) - By Cody McCarson, Reviewed by Martha Weilert
 
 ###Entity Relationship Diagrams
-* [Users](#) - By Chris Yaeger, Reviewed By Mitchell Battles
+* [Users](https://github.com/essxpd/CS4320-ATeam/wiki/ERD-for-User-accounts) - By Chris Yaeger, Reviewed By Mitchell Battles
