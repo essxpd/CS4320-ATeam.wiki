@@ -1,0 +1,42 @@
+# Sprint Meeting 1
+
+## Attendees
+1. Chris Yaeger
+2. Cody McCarson
+3. Evan Schaffer
+4. Jeremy Evers
+5. Mitchell Battles
+6. Martha Weilert
+
+## Location/Time
+* Student Center, Room 2200B
+* 2:00 PM to 4:00 PM
+
+## Sprint 1 Milestone Targets
+
+### Creation DDL
+1. Create SQL file to import ERD: Chris
+2. Create JSON file for MongoDB: Jeremy
+
+### Implement DB, seed data for development
+1. Load SQL file into DB: Chris
+2. Create test-user accounts: Chris
+
+### Skeleton of UI fully developed + Logic
+1. Login/Logout FrontEnd Controller/Views: Jeremy
+2. Landing Page FrontEnd Controller/Views: Mitch
+3. MyZou Request Form View: Mitch
+4. MongoDb Scripts: Mitch
+5. MyZou Request Form Controller/Views: Cody
+6. Login/Logout PHP Scripts: Chris
+7. Bio-Data PHP Script: Chris
+8. Admin Page: Evan
+9. 404 Page: Evan
+10. Error Page: Evan
+11. CSS: Martha
+
+### Testing scenarios documented
+- ALL
+
+### Step by step instructions that allow a TA to check out the master branch
+- Cody
