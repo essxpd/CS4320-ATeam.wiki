@@ -33,7 +33,7 @@
 8. Admin Page: Evan
 9. 404 Page: Evan
 10. Error Page: Evan
-11. CSS: Martha
+11. CSS/Flushing Out UI: Martha
 
 ### Testing scenarios documented
 - ALL
