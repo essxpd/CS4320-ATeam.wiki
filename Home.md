@@ -10,6 +10,10 @@ Users will register an account, login, then answer questions to determine what s
 
 FERPA scores will be kept in the database and will be checked before a request can be made for access. All other relevant information will also be kept in a database.
 
+### Table of Contents
+
+1. [Exercise 2](https://github.com/essxpd/CS4320-ATeam/wiki/Exercise-2)
+
 ###Project Members:
 **Chris Yaeger**
 * Project Point-of-Contact
@@ -29,7 +33,3 @@ FERPA scores will be kept in the database and will be checked before a request c
 
 **Evan Schaffer**
 * Frontend Developer
-
-### Table of Contents
-
-1. [Exercise 2](https://github.com/essxpd/CS4320-ATeam/wiki/Exercise-2)
