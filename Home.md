@@ -18,19 +18,23 @@ FERPA scores will be kept in the database and will be checked before a request c
 ###Project Members:
 **Chris Yaeger**
 * Project Point-of-Contact
-* Backend Developer
+* Login/Logout/BioData PHP Scripts
+* Create & Load PHP
 
 **Jeremy Evers**
-* Backend Developer
+* JSON data for MONGODB
+* Login/Logout Javascript and Views
 
 **Cody McCarson**
-* Frontend Developer
+* Form Controller & Views
 
 **Martha Weilert**
-* Frontend Developer
+* CSS3 + Flushing out UI skeleton
 
 **Mitchell Battles**
-* Backend Developer
+* Landing page view + controller
+* MyZou Form Page View
 
 **Evan Schaffer**
-* Frontend Developer
+* Admin page
+* 404/Error pages
