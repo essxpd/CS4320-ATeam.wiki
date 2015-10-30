@@ -27,6 +27,7 @@ FERPA scores will be kept in the database and will be checked before a request c
 
 **Cody McCarson**
 * Form Controller & Views
+* Wrike Admin, Wiki Updater
 
 **Martha Weilert**
 * CSS3 + Flushing out UI skeleton
