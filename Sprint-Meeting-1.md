@@ -27,7 +27,7 @@
 1. Login/Logout FrontEnd Controller/Views: Jeremy
 2. Landing Page FrontEnd Controller/Views: Mitch
 3. MyZou Request Form View: Mitch
-4. MongoDb Scripts: Mitch
+4. <strike>MongoDb Scripts: Mitch</strike>
     + https://github.com/essxpd/CS4320-ATeam/commit/d1dfed9d1aa82832b2e196f669eed969099168aa
 5. MyZou Request Form Controller/Views: Cody
 6. Login/Logout PHP Scripts: Chris
