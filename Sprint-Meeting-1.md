@@ -27,7 +27,9 @@
 1. Login/Logout FrontEnd Controller/Views: Jeremy
     + https://github.com/essxpd/CS4320-ATeam/commit/46aa26615ee08f208a00132d1b0f80d67f50b349
 2. Landing Page FrontEnd Controller/Views: Mitch
+    + https://github.com/essxpd/CS4320-ATeam/commit/093cdf85fb5aa0510098fd193c6369545ae094a9
 3. MyZou Request Form View: Mitch
+    + https://github.com/essxpd/CS4320-ATeam/commit/093cdf85fb5aa0510098fd193c6369545ae094a9
 4. MongoDb Scripts: Mitch
     + https://github.com/essxpd/CS4320-ATeam/commit/d1dfed9d1aa82832b2e196f669eed969099168aa
 5. MyZou Request Form Controller/Views: Cody
