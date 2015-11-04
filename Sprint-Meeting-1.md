@@ -30,6 +30,7 @@
 4. MongoDb Scripts: Mitch
     + https://github.com/essxpd/CS4320-ATeam/commit/d1dfed9d1aa82832b2e196f669eed969099168aa
 5. MyZou Request Form Controller/Views: Cody
+    + https://github.com/essxpd/CS4320-ATeam/commit/60f6e0356675d0ba1dcd55c3fce2300cdc06f521
 6. Login/Logout PHP Scripts: Chris
 7. Bio-Data PHP Script: Chris
 8. Admin Page: Evan
@@ -41,4 +42,4 @@
 - ALL
 
 ### Step by step instructions that allow a TA to check out the master branch
-- Cody
+- ALL
