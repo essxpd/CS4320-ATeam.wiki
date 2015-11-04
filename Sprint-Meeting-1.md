@@ -40,6 +40,11 @@
 9. 404 Page: Evan
 10. Error Page: Evan
 11. CSS/Flushing Out UI: Martha
+    + main.css https://github.com/essxpd/CS4320-ATeam/commit/0746db228bcbbf4bfa2a6f0192767e792ef5760a
+    + login.css https://github.com/essxpd/CS4320-ATeam/commit/e5a7fd49a0ee6691bd197042eeceb10a2777406a
+    + 404 and error.css https://github.com/essxpd/CS4320-ATeam/commit/8c612e94dbb000330e52ae02b94d745506782613
+    + applicant.css https://github.com/essxpd/CS4320-ATeam/commit/343f136d9ac85f013be5109ab41cf8f92c0a79a3
+    + form.css https://github.com/essxpd/CS4320-ATeam/commit/824003176c1ff37ee75036d45231a2238e321f37
 
 ### Testing scenarios documented
 - ALL
