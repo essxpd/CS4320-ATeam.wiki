@@ -25,13 +25,16 @@
 
 ### Skeleton of UI fully developed + Logic
 1. Login/Logout FrontEnd Controller/Views: Jeremy
+    + https://github.com/essxpd/CS4320-ATeam/commit/46aa26615ee08f208a00132d1b0f80d67f50b349
 2. Landing Page FrontEnd Controller/Views: Mitch
 3. MyZou Request Form View: Mitch
 4. MongoDb Scripts: Mitch
     + https://github.com/essxpd/CS4320-ATeam/commit/d1dfed9d1aa82832b2e196f669eed969099168aa
 5. MyZou Request Form Controller/Views: Cody
     + https://github.com/essxpd/CS4320-ATeam/commit/60f6e0356675d0ba1dcd55c3fce2300cdc06f521
-6. Login/Logout PHP Scripts: Chris
+6. Login/Logout PHP Scripts: Chris and Jeremy
+    + (logout) https://github.com/essxpd/CS4320-ATeam/commit/556f92854daaf7dcab5cd94fb19351950f68bc65
+    + (login) https://github.com/essxpd/CS4320-ATeam/commit/2dce7effaf88a5d0e89e7b30e99d434d3063e236
 7. Bio-Data PHP Script: Chris
 8. Admin Page: Evan
 9. 404 Page: Evan
