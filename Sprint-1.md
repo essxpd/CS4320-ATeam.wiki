@@ -60,7 +60,7 @@
     + form.css https://github.com/essxpd/CS4320-ATeam/commit/824003176c1ff37ee75036d45231a2238e321f37
 
 ### Testing scenarios documented
-* AIM:
+* Aim/Goal:
     * SQL Database Testing
         + SQL Penetration Testing
         + Login Pseudo-User Testing
@@ -71,6 +71,8 @@
     * Integration Testing Still needs to be done for all of the PHP scripts.
     * Regression and Integration Testing is currently being performed on the login scripts
 * Practical Testing for Sprint 1:
+    * Main.js
+        + Tested whether body's links would change based on ferpa score. Tried page view with ferpa < 85 and ferpa >= 85. Views changed. You get a link to take the ferpa if < 85. If > 85, you can go to the form page.
 
 ### Step by step instructions that allow a TA to check out the master branch
 - Login page can be viewed here
