@@ -66,6 +66,12 @@
     * Framework has pre-packaged error suits for many functionalties
         + e.g., Route Providing, scope variable control, etc..
     * Integration Testing Still needs to be done for all of the PHP scripts.
+    * Regression and Integration Testing is currently being performed on the login scripts
 
 ### Step by step instructions that allow a TA to check out the master branch
-- ALL
+- Login page can be viewed here
+    + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
+        * This is currently in the middle of a regression test.
+- Main Document can be viewed here (Student user is the default currently)
+    + http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/
+        * Dummy Data is being successfully passed back and forth via MongoDB
