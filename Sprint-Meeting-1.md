@@ -39,6 +39,7 @@
     + (login) https://github.com/essxpd/CS4320-ATeam/commit/8adaf60186f7ce62756b3a8972463a3f253bcee1
 7. Bio-Data PHP Script: Chris
 8. Admin Page: Evan
+    + https://github.com/essxpd/CS4320-ATeam/commit/4ba382a77338bf73bc5b703fe2e3ba1b81b4a395
 9. 404 Page: Evan
 10. Error Page: Evan
 11. CSS/Flushing Out UI: Martha
