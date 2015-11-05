@@ -40,6 +40,8 @@
 7. Bio-Data PHP Script: Chris
 8. Admin Page: Evan
     + https://github.com/essxpd/CS4320-ATeam/commit/4ba382a77338bf73bc5b703fe2e3ba1b81b4a395
+    + https://github.com/essxpd/CS4320-ATeam/commit/5462cc0c486276ad434f6c967c67de34e6fdb239
+    + (added form builder plugin) https://github.com/essxpd/CS4320-ATeam/commit/d718f45f55bcc01768088747ac0ef6a5ccc6d6ea
 9. 404 Page: Evan
     + (Added page) https://github.com/essxpd/CS4320-ATeam/commit/86f07c6241d9edbf3fb759f48e1f9fec75e6ee88
     + (Set up routing) https://github.com/essxpd/CS4320-ATeam/commit/ca760f395e0872dbc38c72e2b5afdfcfd1b532d3
