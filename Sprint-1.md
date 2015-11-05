@@ -113,6 +113,12 @@
              + Upon hitting the submit button all of the form data will be uploaded to MongoDB
         * If the user's FERPA score is below 85 then that link will, instead, be to take the FERPA quiz again.
         * The user can view all previously submitted forms, these are pulled down directly from MongoDB
+    + The Admin User is not default and can only be visited (currently) by going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin
+        * By clicking on the created forms the user can see previously created forms
+             + Options are presented for the user but have only been implemented via stubs
+             + Dummy data is currently being used, but will soon be pulled from MongoDB
+        * By clicking the 'Create new form' button, the user will be redirected to a page where they will be able to create and save new forms.
+             + This page has only been partially designed as it was not a part of this sprint.
 - Various Error pages have been implemented as well
     + 404 Page : http://a-team.cloudapp.net/testProject/CS4320-ATeam/views/404.html
     + Error Page : http://a-team.cloudapp.net/testProject/CS4320-ATeam/views/error.html
