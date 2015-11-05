@@ -50,6 +50,13 @@
 
 ### Testing scenarios documented
 - ALL
+    * SQL Database Testing
+        + SQL Penetration Testing
+        + Login Pseudo-User Testing
+    * Mongo Database Testing
+        + Mongo Penetration Testing
+    * Framework has pre-packaged error suits for many functionalties
+        + e.g., Route Providing, scope variable control, etc..
 
 ### Step by step instructions that allow a TA to check out the master branch
 - ALL
