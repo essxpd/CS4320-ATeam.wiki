@@ -18,7 +18,6 @@
 ### Creation DDL
 1. Create SQL file to import ERD: Chris
    + https://github.com/essxpd/CS4320-ATeam/commit/4579e3383a19145ea5da49fc79a2d3d9c7dea121
-2. Create JSON file for MongoDB: Jeremy
 
 ### Implement DB, seed data for development
 1. Load SQL file into DB: Chris
@@ -61,7 +60,6 @@
     + form.css https://github.com/essxpd/CS4320-ATeam/commit/824003176c1ff37ee75036d45231a2238e321f37
 
 ### Testing scenarios documented
-- ALL
     * SQL Database Testing
         + SQL Penetration Testing
         + Login Pseudo-User Testing
