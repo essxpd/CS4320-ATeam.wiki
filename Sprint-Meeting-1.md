@@ -41,7 +41,11 @@
 8. Admin Page: Evan
     + https://github.com/essxpd/CS4320-ATeam/commit/4ba382a77338bf73bc5b703fe2e3ba1b81b4a395
 9. 404 Page: Evan
+    + (Added page) https://github.com/essxpd/CS4320-ATeam/commit/86f07c6241d9edbf3fb759f48e1f9fec75e6ee88
+    + (Set up routing) https://github.com/essxpd/CS4320-ATeam/commit/ca760f395e0872dbc38c72e2b5afdfcfd1b532d3
 10. Error Page: Evan
+    + (Added page) https://github.com/essxpd/CS4320-ATeam/commit/86f07c6241d9edbf3fb759f48e1f9fec75e6ee88
+    + (Set up routing) https://github.com/essxpd/CS4320-ATeam/commit/ca760f395e0872dbc38c72e2b5afdfcfd1b532d3
 11. CSS/Flushing Out UI: Martha
     + main.css https://github.com/essxpd/CS4320-ATeam/commit/0746db228bcbbf4bfa2a6f0192767e792ef5760a
     + login.css https://github.com/essxpd/CS4320-ATeam/commit/e5a7fd49a0ee6691bd197042eeceb10a2777406a
