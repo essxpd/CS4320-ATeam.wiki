@@ -77,7 +77,9 @@
         * Dummy Data is being successfully passed back and forth via MongoDB
     + The Student User page shows some of the user's bio data
         * By clicking on the fill in form button the user can fill in a new SiS form.
-             + Inside the form there are a number of options that can be selected, dummy data is being supplied currently
+             + Inside the form there are a number of options that can be selected, dummy data is being supplied 
+                  currently
+             + All data interacting with MongoDB can be viewed in the Developer Tools Console included in your Web   Explorer of choice
              + Upon hitting the submit button all of the form data will be uploaded to MongoDB
         * If the user's FERPA score is below 85 then that link will, instead, be to take the FERPA quiz again.
         * The user can view all previously submitted forms, these are pulled down directly from MongoDB
