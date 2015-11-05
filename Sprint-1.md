@@ -1,4 +1,4 @@
-# Sprint Meeting 1
+# Sprint 1
 
 ## Attendees
 1. Chris Yaeger
