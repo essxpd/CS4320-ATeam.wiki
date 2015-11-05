@@ -22,6 +22,7 @@
 ### Implement DB, seed data for development
 1. Load SQL file into DB: Chris
 2. Create test-user accounts: Chris
+3. MongoDB is done dynamically on input - no seed.
 
 ### Skeleton of UI fully developed + Logic
 1. Login/Logout FrontEnd Controller/Views: Jeremy
