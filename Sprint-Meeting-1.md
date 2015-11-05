@@ -22,7 +22,7 @@
 
 ### Implement DB, seed data for development
 1. Load SQL file into DB: Chris
-   N/A
+   + N/A
 2. Create test-user accounts: Chris
    + https://github.com/essxpd/CS4320-ATeam/commit/22ff43644411169c1127c04dc77557aa8fdf7f0c
 3. MongoDB is done dynamically on input - no seed.
