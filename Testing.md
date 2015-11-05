@@ -1,0 +1,42 @@
+# Testing scenarios documented
+
+## Sprint 1
+* Aim/Goal:
+    * SQL Database Testing
+        + SQL Penetration Testing
+        + Login Pseudo-User Testing
+    * Mongo Database Testing
+        + Mongo Penetration Testing
+    * Framework has pre-packaged error suits for many functionalties
+        + e.g., Route Providing, scope variable control, etc..
+    * Integration Testing Still needs to be done for all of the PHP scripts.
+    * Regression and Integration Testing is currently being performed on the login scripts
+* Practical Testing for Sprint 1:
+    * Main.js
+        + Tested whether body's links would change based on ferpa score. Tried page view with ferpa < 85 and ferpa >= 85. Views changed. You get a link to take the ferpa if < 85. If > 85, you can go to the form page.
+        + Tested mongo insertion by displaying results to console. Everything seems ok.
+        + Used dummy data to test that previous forms were able to be displayed. Created a javascript object called prevForms. Seems ok.
+        + Used alerts and console.logs to test function/button stubs e.g., downloadForm.
+        + Tested ngHide and ngShow to see whether view was being changed based on, say, whether the user wanted to copy their security or answer security questions. Toggled from true to false and vice-versa.
+        + Tested display of security level questions with dummy data object securityLevels. Stubs are printing but it isn't finalized.
+        + Implemented a saveError that displays if fields are left blank. Tested by leaving the fields blank then submitting. Works!
+        + Tested if previously created forms would show up on admin. Uses dummy data rather than pulling from the DB at the moment. These forms also have functioning download/edit/remove function stubs that are called when pressed as well.
+        + Tested functionality of redirect functions to make sure they all work as intended. Examples include error page, 404 page, etc
+        + Tested bio data was successfully being passed to admin pages
+    * Model
+        + Tested MongoDB connection - there is no user to data to connect to MongoDB, only localhost is needed, and the PHP driver comes with pre-packaged Error handling and error checking suites, after an examination of the error log all is well with the connection and with the PHP driver
+        + Tested Data input into Mongo, JavaScript objects are successfully stored no matter the object.
+        + Tested Retrieval of JavaScript objects from Mongo as well as JSON Encoding. Retrieval is successful if the script is passed a pawprint. If the pawprint does not exist in the database then nothing is returned.
+        + Tested RESTful aspects of the script, data cannot be stored by any means other than POST and data cannot be retrieved by any other means than GET, and other HTTP variables do not execute any database transactions, ensuring the stability of the database
+        + Tested that dbconnect.php will successfully make a connection to the database for the page it is included in.
+        + Tested the salt and password hash correctly matches what is stored in the database allowing you to login. 
+
+    * Form Builder
+        + Tested whether the create form page would save as json. The saved forms are currently being dumped into the console via json objects but will soon be dumped into mongo.
+        + Tested if forms could be reloaded via javascript from dummy saved data. Will eventually pull from data from DB.
+    * CSS
+        + Tested using Google Chrome’s Developer Tools Console to make sure that A-Team CSS was not conflicting and was working well with Bootstrap. Tested in mobile to make sure layout was readable on phone and responsive features were working as expected. Used Developer Tools Console to double-check that CSS files were linking properly to their destination for the final merge into master.
+        + Also worked in Brackets text editor to set up ‘Live Demo’ option in order to dynamically test CSS additions.
+        + Appropriate testing to flesh out UI and format involved navigating through web pages and inspecting/rearranging elements that appeared confusing or out-of-place. At a later date this will be tested again by demoing the later sprints to a user group who has not previously seen our web app before and examining how they navigate through it.
+
+## Sprint 2
