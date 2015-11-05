@@ -60,6 +60,7 @@
     + form.css https://github.com/essxpd/CS4320-ATeam/commit/824003176c1ff37ee75036d45231a2238e321f37
 
 ### Testing scenarios documented
+* AIM:
     * SQL Database Testing
         + SQL Penetration Testing
         + Login Pseudo-User Testing
@@ -69,6 +70,7 @@
         + e.g., Route Providing, scope variable control, etc..
     * Integration Testing Still needs to be done for all of the PHP scripts.
     * Regression and Integration Testing is currently being performed on the login scripts
+* Practical Testing for Sprint 1:
 
 ### Step by step instructions that allow a TA to check out the master branch
 - Login page can be viewed here
