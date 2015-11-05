@@ -1,5 +1,10 @@
 # Sprint 1
 
+## Meeting Location/Time
+* Student Center, Room 2200B
+* Thursday, Oct 29th, 2015
+* 2:00 PM to 4:00 PM
+
 ## Attendees
 1. Chris Yaeger
 2. Cody McCarson
@@ -7,11 +12,6 @@
 4. Jeremy Evers
 5. Mitchell Battles
 6. Martha Weilert
-
-## Meeting Location/Time
-* Student Center, Room 2200B
-* Thursday, Oct 29th, 2015
-* 2:00 PM to 4:00 PM
 
 ## Sprint 1 Milestone Targets
 
