@@ -8,7 +8,7 @@
 5. Mitchell Battles
 6. Martha Weilert
 
-## Location/Time
+## Meeting Location/Time
 * Student Center, Room 2200B
 * Thursday, Oct 29th, 2015
 * 2:00 PM to 4:00 PM
