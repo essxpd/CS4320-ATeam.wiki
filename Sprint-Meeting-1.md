@@ -17,11 +17,14 @@
 
 ### Creation DDL
 1. Create SQL file to import ERD: Chris
+   + https://github.com/essxpd/CS4320-ATeam/commit/4579e3383a19145ea5da49fc79a2d3d9c7dea121
 2. Create JSON file for MongoDB: Jeremy
 
 ### Implement DB, seed data for development
 1. Load SQL file into DB: Chris
+   N/A
 2. Create test-user accounts: Chris
+   + https://github.com/essxpd/CS4320-ATeam/commit/22ff43644411169c1127c04dc77557aa8fdf7f0c
 3. MongoDB is done dynamically on input - no seed.
 
 ### Skeleton of UI fully developed + Logic
@@ -39,6 +42,7 @@
     + (logout) https://github.com/essxpd/CS4320-ATeam/commit/556f92854daaf7dcab5cd94fb19351950f68bc65
     + (login) https://github.com/essxpd/CS4320-ATeam/commit/8adaf60186f7ce62756b3a8972463a3f253bcee1
 7. Bio-Data PHP Script: Chris
+    + https://github.com/essxpd/CS4320-ATeam/commit/6a7d2fb8c180ca8ea77fe2fa9f109fff6ae532c0
 8. Admin Page: Evan
     + https://github.com/essxpd/CS4320-ATeam/commit/4ba382a77338bf73bc5b703fe2e3ba1b81b4a395
     + https://github.com/essxpd/CS4320-ATeam/commit/5462cc0c486276ad434f6c967c67de34e6fdb239
