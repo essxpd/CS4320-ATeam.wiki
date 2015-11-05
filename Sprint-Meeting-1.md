@@ -57,6 +57,7 @@
         + Mongo Penetration Testing
     * Framework has pre-packaged error suits for many functionalties
         + e.g., Route Providing, scope variable control, etc..
+    * Integration Testing Still needs to be done for all of the PHP scripts.
 
 ### Step by step instructions that allow a TA to check out the master branch
 - ALL
