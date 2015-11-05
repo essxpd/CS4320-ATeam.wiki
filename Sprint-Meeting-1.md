@@ -75,6 +75,7 @@
 - Main Document can be viewed here (Student user is the default currently)
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/
         * Dummy Data is being successfully passed back and forth via MongoDB
+        * (This can be observed as objects in the console.)
     + The Student User page shows some of the user's bio data
         * By clicking on the fill in form button the user can fill in a new SiS form.
         * If the user's FERPA score is below 85 then that link will, instead, be to take the FERPA quiz again.
