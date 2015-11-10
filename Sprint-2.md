@@ -21,11 +21,14 @@
 ### Finish functionality
 1. Login Controller - Mitch
 2. Routing (Fix app.js) - Cody
+   + https://github.com/essxpd/CS4320-ATeam/commit/b547ef529eba51adeedacadd13b0c5759dc49476
 3. Generating new forms (i.e., security levels + questions) for admin - Evan
 4. View previous submissions - Cody
+   + https://github.com/essxpd/CS4320-ATeam/commit/a54ef7f3ea6b60e0d64851ba01ad4212a35ec073
 5. Search for users and user data (admin) - Chris
 6. Edit pre-existing forms for admin - Mitch
 7. Copy security access level portion of form - Cody
+   + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
 8. Employer view/controller - Jeremy/Martha [XP: eXtreme Programming]
 9. Print form - Chris (Maybe with a partner to make it eXtreme.)
 
