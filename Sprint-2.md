@@ -40,3 +40,6 @@
 ### Testing
 1. All
 
+## Testing
+* https://github.com/essxpd/CS4320-ATeam/wiki/Testing
+
