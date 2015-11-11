@@ -26,11 +26,13 @@
 4. View previous submissions - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/a54ef7f3ea6b60e0d64851ba01ad4212a35ec073
 5. Search for users and user data (admin) - Chris
+   + https://github.com/essxpd/CS4320-ATeam/commit/82813c1c3170b17c961c85340ee67f6551785fcb
 6. Edit pre-existing forms for admin - Mitch
 7. Copy security access level portion of form - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
 8. Employer view/controller - Jeremy/Martha [XP: eXtreme Programming]
-9. Print form - Chris/Cody/Mitch
+9. Print form - Chris/Cody/Mitch (you guys add additional commits here too)
+   + https://github.com/essxpd/CS4320-ATeam/commit/3f899d247ea9279e4931cb0686a7a0e3b25b5ddc
 
 ### Styling
 1. Continue styling - Martha
