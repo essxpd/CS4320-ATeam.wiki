@@ -18,7 +18,7 @@
 ### Re-Initialization of the DML
 1. Finish implementing form data - Mitch
 
-### Finish functionality
+### Continue working on functionality
 1. Login Controller - Mitch/Cody [XP]
    + https://github.com/essxpd/CS4320-ATeam/commit/fec3d50c67b1bd0ede2ab25dc77cee38f00575c1
 2. Routing (Fix app.js) - Cody
