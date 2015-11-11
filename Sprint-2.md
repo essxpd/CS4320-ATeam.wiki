@@ -31,6 +31,7 @@
 7. Copy security access level portion of form - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
 8. Employer view/controller - Jeremy/Martha [XP: eXtreme Programming]
+   + https://github.com/essxpd/CS4320-ATeam/commit/6503df97ebd98a607bdfc51c10164684737a3893
 9. Print form - Chris/Cody/Mitch (you guys add additional commits here too)
    + https://github.com/essxpd/CS4320-ATeam/commit/3f899d247ea9279e4931cb0686a7a0e3b25b5ddc
 
