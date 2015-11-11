@@ -19,7 +19,8 @@
 1. Finish implementing form data - Mitch
 
 ### Finish functionality
-1. Login Controller - Mitch
+1. Login Controller - Mitch/Cody [XP]
+   + https://github.com/essxpd/CS4320-ATeam/commit/fec3d50c67b1bd0ede2ab25dc77cee38f00575c1
 2. Routing (Fix app.js) - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/b547ef529eba51adeedacadd13b0c5759dc49476
 3. Generating new forms (i.e., security levels + questions) for admin - Evan
@@ -30,16 +31,16 @@
 6. Edit pre-existing forms for admin - Mitch
 7. Copy security access level portion of form - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
-8. Employer view/controller - Jeremy/Martha [XP: eXtreme Programming]
+8. Employer view/controller - Jeremy/Martha [XP]
    + https://github.com/essxpd/CS4320-ATeam/commit/6503df97ebd98a607bdfc51c10164684737a3893
-9. Print form - Chris/Cody/Mitch (you guys add additional commits here too)
+9. Print form - Chris/Cody/Mitch [XP]
    + https://github.com/essxpd/CS4320-ATeam/commit/3f899d247ea9279e4931cb0686a7a0e3b25b5ddc
 
 ### Styling
 1. Continue styling - Martha
 
 ### Testing
-1. All
+1. All - See Below
 
 ## Testing
 * https://github.com/essxpd/CS4320-ATeam/wiki/Testing
