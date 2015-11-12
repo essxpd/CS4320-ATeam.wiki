@@ -40,3 +40,11 @@
         + Appropriate testing to flesh out UI and format involved navigating through web pages and inspecting/rearranging elements that appeared confusing or out-of-place. At a later date this will be tested again by demoing the later sprints to a user group who has not previously seen our web app before and examining how they navigate through it.
 
 ## Sprint 2
+
+* Sprint 1 Testing still applies... Plus...
+* PDF Printing
+  * Tested that the correct data is generated into a PDF when a previous submission is clicked. 
+* Employer View
+  * Tested that the forms were generated and pulled down correctly.
+  * Tested that only forms from the users department are pulled down so that employers cannot see applications for other departments
+  * Tested that logging in as an employer automatically redirects to the employer page
