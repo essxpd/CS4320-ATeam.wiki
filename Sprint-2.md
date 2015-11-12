@@ -66,6 +66,15 @@
     + The Admin User is not default and can only currently be visited by going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin (Not currently restricted to non-admin. Work in progress!)
         * The admin can edit/remove created forms
              + Currently these are just stubs.
+        * The admin can create new forms
+             + Either click on the button at the bottom of the page or go to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/createForm
+             + Admins can select which application they would like to create a form for (MyZou would be an example)
+             + They create forms by designating roles for different security levels and what they let you view/update
+             + These forms will appear on the admin home page (http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin) after submission
+
+        * The admin can search all users submitted applications
+             + Ex: type 103 in the search bar to see all of user 103's searches
+             + You can click on the results to get a pdf
         * TBC
     + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
         * The employer can view forms made by applicants in their department (opens them in a pdf view)
