@@ -49,9 +49,10 @@
 
 ***
 
-
 ## Testing
 * https://github.com/essxpd/CS4320-ATeam/wiki/Testing
+
+***
 
 ## Step by step instructions that allow a TA to check out the master branch
 - Login page can be viewed here
