@@ -46,6 +46,10 @@
   * Tested that the correct data is generated into a PDF when a previous submission is clicked.
   * Tested that the PDF’s generated from the admin page use the correct users data.
   * Tested that the correct forms are pulled when an SSO is submitted in the admin page.
+  * Made sure update or view are printed as requested by the user.
+  * Assured correct format was maintained for the pdf.
+* Form View
+  * Ensured User was properly redirected to landing page to avoid multiple identical submissions.
 * Employer View
   * Tested that the forms were generated and pulled down correctly.
   * Tested that only forms from the users department are pulled down so that employers cannot see applications for other departments
