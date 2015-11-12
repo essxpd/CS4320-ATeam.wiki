@@ -44,8 +44,9 @@
 1. Continue styling - Martha
    + https://github.com/essxpd/CS4320-ATeam/commit/669eabb0c266ac5dfcc1d64ccdd06adf6be4dd73
 
-### Testing
-1. All - See Below
+
+***
+
 
 ## Testing
 * https://github.com/essxpd/CS4320-ATeam/wiki/Testing
