@@ -37,7 +37,7 @@
    + Admin forms in their entirety were backlogged to sprint 3.
 7. Copy security access level portion of form - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
-   [Recent changes made this defunct. Backlogged to Sprint 3.]
+   + [Recent changes made this defunct. Backlogged to Sprint 3.]
 8. Employer view/controller - Jeremy/Martha [XP]
    + https://github.com/essxpd/CS4320-ATeam/commit/6503df97ebd98a607bdfc51c10164684737a3893
 9. Print form - Chris/Cody/Mitch [XP]
