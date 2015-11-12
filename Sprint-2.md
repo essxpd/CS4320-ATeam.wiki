@@ -1,5 +1,9 @@
 # Sprint 2
 
+
+***
+
+
 ## Meeting Location/Time
 * Student Center, Room 2200B
 * Thursday, November 5th, 2015
@@ -12,6 +16,10 @@
 4. Jeremy Evers
 5. Mitchell Battles
 6. Martha Weilert
+
+
+***
+
 
 ## Sprint 2 Milestone Targets
 
