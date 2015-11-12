@@ -75,6 +75,5 @@
         * The admin can search all users submitted applications
              + Ex: type 103 in the search bar to see all of user 103's form submissions
              + You can click on the results to get a pdf
-        * TBC
     + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
         * The employer can view forms made by applicants in their department (opens them in a pdf view)
