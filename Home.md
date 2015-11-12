@@ -15,6 +15,7 @@ FERPA scores will be kept in the database and will be checked before a request c
 1. [Exercise 2](https://github.com/essxpd/CS4320-ATeam/wiki/Exercise-2)
 2. [Sprint 1](https://github.com/essxpd/CS4320-ATeam/wiki/Sprint-1)
 3. [Sprint 2](https://github.com/essxpd/CS4320-ATeam/wiki/Sprint-2)
+4. [Sprint 3](https://github.com/essxpd/CS4320-ATeam/wiki/Sprint-3)
 
 ###Project Members:
 **Chris Yaeger**
