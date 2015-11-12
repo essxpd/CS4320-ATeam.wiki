@@ -59,3 +59,7 @@
   * Tested that when new forms are created and the update option is checked for a security role, the view option will also be checked.
   * Tested that newly created forms were properly being pushed to our DB.
   * Tested that newly created forms were being displayed on the admin page with the correct key value for our DB.
+* CSS
+  * Tested the CSS using Chrome's Developer Tools. Tested on various sites to make sure CSS was functional, and started working on scaling the new features to suit mobile layouts. However, this feature has not been fully implemented, and will continue to be fleshed out until everything is working properly during Sprint 3.
+  * Again, worked predominantly in Bracket's 'Live Demo' feature to monitor CSS changes. 
+  * Near the end of Sprint 3, a user demo group (aka people who haven't seen the webpage before) will be brought to test the site and its functionality.
