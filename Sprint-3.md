@@ -29,7 +29,7 @@
 9. Styling, Final Touches - Martha
 10. Form Page - Martha
    + Check for blank form. Reject if only bio-data.
-   + Additional improvements?
+   + Back button (maybe on other pages too)
 11. Better error reporting - Chris
    + Reimplement 404 and error page redirects
    + Give user better feedback on mistakes/error
