@@ -14,19 +14,24 @@
 
 ## Sprint 3 Milestone Targets
 1. Routing after login based on security level - Jeremy
-2. Copy security portion of form + formatting form submissions - 
-3. Formating PDF
-4. Incorporating new admin-created forms
-5. Logger
+2. Copy security portion of form + formatting form submissions - Cody
+3. Formating PDF - Jeremy/Martha
+4. Incorporating new admin-created forms - Evan/Mitch
+5. Logger - Chris
 6. Flesh out admin page
-   + Edit/remove existing forms
-   + Search functionality
-   + Accept/reject employer-approved forms
+   + Edit/remove existing forms - Evan
+   + Search functionality - Chris
+   + Accept/reject employer-approved forms - Jeremy/Cody
 7. Employer page
-   + Accept/reject submitted forms
+   + Accept/reject submitted forms - Jeremy/Cody
 8. Unit Testing
-   + w/ QUnit (https://qunitjs.com/)
-9. Styling, Final Touches
+   + w/ QUnit (https://qunitjs.com/) - Mitch
+9. Styling, Final Touches - Martha
+10. If done with all of the above:
+   + E-signatures: [TBD]
+   + Additional cosmetic work: [TBD]
+   + SysAdmin Page: [TBD]
+
 
 ***
 
