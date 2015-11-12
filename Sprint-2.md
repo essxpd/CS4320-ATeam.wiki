@@ -71,7 +71,6 @@
              + Admins can select which application they would like to create a form for (MyZou would be an example)
              + They create forms by designating roles for different security levels and what they let you view/update
              + These forms will appear on the admin home page (http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin) after submission
-
         * The admin can search all users submitted applications
              + Ex: type 103 in the search bar to see all of user 103's searches
              + You can click on the results to get a pdf
