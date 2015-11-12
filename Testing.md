@@ -43,8 +43,15 @@
 
 * Sprint 1 Testing still applies... Plus...
 * PDF Printing
-  * Tested that the correct data is generated into a PDF when a previous submission is clicked. 
+  * Tested that the correct data is generated into a PDF when a previous submission is clicked.
+  * Tested that the PDF’s generated from the admin page use the correct users data.
+  * Tested that the correct forms are pulled when an SSO is submitted in the admin page.
 * Employer View
   * Tested that the forms were generated and pulled down correctly.
   * Tested that only forms from the users department are pulled down so that employers cannot see applications for other departments
   * Tested that logging in as an employer automatically redirects to the employer page
+* Admin View
+  * Tested that the forms cannot be created without proper fields being filled out.
+  * Tested that when new forms are created and the update option is checked for a security role, the view option will also be checked.
+  * Tested that newly created forms were properly being pushed to our DB.
+  * Tested that newly created forms were being displayed on the admin page with the correct key value for our DB.
