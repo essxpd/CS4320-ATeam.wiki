@@ -29,12 +29,13 @@
 5. Search for users and user data (admin) - Chris
    + https://github.com/essxpd/CS4320-ATeam/commit/82813c1c3170b17c961c85340ee67f6551785fcb
 6. Edit pre-existing forms for admin - Mitch
+   + Admin forms in their entirety were backlogged to sprint 3.
 7. Copy security access level portion of form - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/7ce601e1dc1d8284091217eed9c4c057a3956b37
 8. Employer view/controller - Jeremy/Martha [XP]
    + https://github.com/essxpd/CS4320-ATeam/commit/6503df97ebd98a607bdfc51c10164684737a3893
 9. Print form - Chris/Cody/Mitch [XP]
-   + https://github.com/essxpd/CS4320-ATeam/commit/3f899d247ea9279e4931cb0686a7a0e3b25b5ddc
+   + https://github.com/essxpd/CS4320-ATeam/commit/7c59939130e883de07aecf2ecf11dd4c2a14e83d
 
 ### Styling
 1. Continue styling - Martha
