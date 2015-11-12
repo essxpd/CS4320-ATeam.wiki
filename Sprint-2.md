@@ -1,9 +1,3 @@
-# Sprint 2
-
-
-***
-
-
 ## Meeting Location/Time
 * Student Center, Room 2200B
 * Thursday, November 5th, 2015
