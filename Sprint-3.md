@@ -27,11 +27,17 @@
 8. Unit Testing
    + w/ QUnit (https://qunitjs.com/) - Mitch
 9. Styling, Final Touches - Martha
-10. If done with all of the above:
+10. Form Page - Martha
+   + Check for blank form. Reject if only bio-data.
+   + Additional improvements?
+11. Better error reporting - Chris
+   + Reimplement 404 and error page redirects
+   + Give user better feedback on mistakes/error
+12. If done with all of the above:
    + E-signatures: [TBD]
    + Additional cosmetic work: [TBD]
    + SysAdmin Page: [TBD]
-
+13. Party button - Martha
 
 ***
 
