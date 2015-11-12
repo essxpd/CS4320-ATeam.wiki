@@ -24,7 +24,9 @@
    + https://github.com/essxpd/CS4320-ATeam/commit/fec3d50c67b1bd0ede2ab25dc77cee38f00575c1
 2. Routing (Fix app.js) - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/b547ef529eba51adeedacadd13b0c5759dc49476
-3. Generating new forms (i.e., security levels + questions) for admin - Evan
+3. Generating new forms (i.e., security levels + questions) for admin
+   + https://github.com/essxpd/CS4320-ATeam/commit/70b99e2264ae124f402f72c6e31b353ae6b5fa09
+   + https://github.com/essxpd/CS4320-ATeam/commit/279bd94c854d7848d50c4701b4c8955128503634
 4. View previous submissions - Cody
    + https://github.com/essxpd/CS4320-ATeam/commit/a54ef7f3ea6b60e0d64851ba01ad4212a35ec073
 5. Search for users and user data (admin) - Chris
