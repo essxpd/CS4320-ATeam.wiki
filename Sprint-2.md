@@ -55,6 +55,17 @@
 ***
 
 ## Step by step instructions that allow a TA to check out the master branch
+
+- Login Info
+  + Username: 100, Password: Ateam4320
+    * Regular User with < 85 FERPA score
+  + Username: 103, Password: Ateam4320
+    * Regular User with > 85 FERPA score
+  + Username: 101, Password: Ateam4320
+    * Admin
+  + Username: 102, Password: Ateam4320
+    * Employer-User
+
 - Login page can be viewed here
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
         * This is currently in the middle of a regression test.
