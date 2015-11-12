@@ -1,0 +1,74 @@
+## Meeting Location/Time
+* Student Center, Room 2200A
+* Thursday, November 12th, 2015
+* 2:00 PM to 4:00 PM
+
+## Attendees
+1. Chris Yaeger
+2. Cody McCarson
+3. Evan Schaffer
+4. Jeremy Evers
+5. Mitchell Battles
+
+***
+
+## Sprint 3 Milestone Targets
+1. Routing after login based on security level - Jeremy
+2. Copy security portion of form + formatting form submissions - 
+3. Formating PDF
+4. Incorporating new admin-created forms
+5. Logger
+6. Flesh out admin page
+   + Edit/remove existing forms
+   + Search functionality
+   + Accept/reject employer-approved forms
+7. Employer page
+   + Accept/reject submitted forms
+8. Unit Testing
+   + w/ QUnit (https://qunitjs.com/)
+9. Styling, Final Touches
+
+***
+
+## Testing
+* https://github.com/essxpd/CS4320-ATeam/wiki/Testing
+
+***
+
+## Step by step instructions that allow a TA to check out the master branch
+
+- Login Info
+  + Username: 100, Password: Ateam4320
+    * Regular User with < 85 FERPA score
+  + Username: 103, Password: Ateam4320
+    * Regular User with > 85 FERPA score
+  + Username: 101, Password: Ateam4320
+    * Admin
+  + Username: 102, Password: Ateam4320
+    * Employer-User
+
+- Login page can be viewed here
+    + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
+        * This is currently in the middle of a regression test.
+- Main Document can be viewed here (Applicant/Normal User is the default currently)
+    + http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/
+        * It is successfully passing "real" data back and forth to a MongoDB
+        * User "bio" data is being retrieved from a MySQL database
+    + The normal user landing page greets the user and displays their FERPA score plus their previously submitted forms
+        * By clicking on the fill out form button the user can fill in a new SiS form.
+             + Inside the form, the remainder of the user's bio data is printed at the top to be submitted along with the user's responses.
+             + Once submitted, the data is inserted into the MongoDB and the user is redirected back to the landing page where they can view their most recent submission. The submission list is sorted by date.
+             + If you click on one of the previous submissions, you will be redirected to a PDF version of the document (currently very simplified) to print/download.
+        * If the user's FERPA score is below 85 then that link will, instead, be to take the FERPA quiz again.
+    + The Admin User is not default and can only currently be visited by going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin (Not currently restricted to non-admin. Work in progress!)
+        * The admin can edit/remove created forms
+             + Currently these are just stubs.
+        * The admin can create new forms
+             + Either click on the button at the bottom of the page or go to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/createForm
+             + Admins can select which application they would like to create a form for (MyZou would be an example)
+             + They create forms by designating roles for different security levels and what they let you view/update. Currently these aren't being saved properly and a blank pop-up will occur if you try.
+        * The admin can search all users submitted applications. This is implemented on the admin page but not well documented. It is a blank unlabeled text input.
+             + Ex: type 103 in the search bar to see all of user 103's form submissions
+             + You can click on the results to get a pdf
+    + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
+        * The employer can view forms made by applicants in their department (opens them in a pdf view)
