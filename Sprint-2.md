@@ -86,9 +86,8 @@
         * The admin can create new forms
              + Either click on the button at the bottom of the page or go to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/createForm
              + Admins can select which application they would like to create a form for (MyZou would be an example)
-             + They create forms by designating roles for different security levels and what they let you view/update
-             + These forms will appear on the admin home page (http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin) after submission
-        * The admin can search all users submitted applications
+             + They create forms by designating roles for different security levels and what they let you view/update. Currently these aren't being saved properly and a blank pop-up will occur if you try.
+        * The admin can search all users submitted applications. This is implemented on the admin page but not well documented. It is a blank unlabeled text input.
              + Ex: type 103 in the search bar to see all of user 103's form submissions
              + You can click on the results to get a pdf
     + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
