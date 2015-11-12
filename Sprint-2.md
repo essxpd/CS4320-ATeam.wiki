@@ -17,6 +17,7 @@
 
 ### Re-Initialization of the DML
 1. Finish implementing form data - Mitch
+   + https://github.com/essxpd/CS4320-ATeam/commit/bebf9bb1871b10a7f8f7cbebfe5ed24eb7649568
 
 ### Continue working on functionality
 1. Login Controller - Mitch/Cody [XP]
@@ -64,3 +65,5 @@
         * The admin can edit/remove created forms
              + Currently these are just stubs.
         * TBC
+    + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
+        * The employer can view forms made by applicants in their department (opens them in a pdf view)
