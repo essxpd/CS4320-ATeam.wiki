@@ -14,7 +14,7 @@
 
 ## Sprint 3 Milestone Targets
 1. Routing after login based on security level - Jeremy
-2. Copy security portion of form + formatting form submissions - Cody
+2. Copy security portion of form + misc form details - Cody
 3. Formating PDF - Jeremy/Martha
 4. Incorporating new admin-created forms - Evan/Mitch
 5. Logger - Chris
