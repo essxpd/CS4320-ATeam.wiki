@@ -19,6 +19,7 @@
 3. Formating PDF - Jeremy/Martha
 4. Incorporating new admin-created forms - Evan/Mitch
 5. Logger - Chris
+   + https://github.com/essxpd/CS4320-ATeam/commit/63ca00825a98d1312d3dfa295c6a7ccdcb1c8ee0
 6. Flesh out admin page
    + Edit/remove existing forms - Evan
    + Search functionality - Chris
