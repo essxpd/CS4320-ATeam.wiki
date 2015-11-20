@@ -14,9 +14,11 @@
 
 ## Sprint 3 Milestone Targets
 1. Routing after login based on security level - Jeremy
+   + (https://github.com/essxpd/CS4320-ATeam/commit/8ed1e8d63228dd791e193705c10d18fb15350d8e)
 2. Copy security portion of form + misc form details - Cody
    + (https://github.com/essxpd/CS4320-ATeam/commit/c045cddc78c2740e795c4fff163a8a6b41f0fa9c)
 3. Formating PDF - Jeremy/Martha
+   + (https://github.com/essxpd/CS4320-ATeam/commit/8ed1e8d63228dd791e193705c10d18fb15350d8e)
 4. Incorporating new admin-created forms - Evan/Mitch
 5. Logger - Chris
    + https://github.com/essxpd/CS4320-ATeam/commit/63ca00825a98d1312d3dfa295c6a7ccdcb1c8ee0
