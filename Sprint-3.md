@@ -25,8 +25,10 @@
    + Search functionality - Chris
        + https://github.com/essxpd/CS4320-ATeam/commit/1eb70ad66dca29cc1d95b96d9ab3dcd1e8663f2d
    + Accept/reject employer-approved forms - Jeremy/Cody
+       + https://github.com/essxpd/CS4320-ATeam/commit/8a307cc9bf7e8b3e368b63f2d68f6792d89dc7ea
 7. Employer page
    + Accept/reject submitted forms - Jeremy/Cody
+       + https://github.com/essxpd/CS4320-ATeam/commit/8a307cc9bf7e8b3e368b63f2d68f6792d89dc7ea
 8. Unit Testing
    + w/ QUnit (https://qunitjs.com/) - Mitch
 9. Styling, Final Touches - Martha
