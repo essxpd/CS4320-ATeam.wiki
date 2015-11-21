@@ -105,8 +105,11 @@
              + Either click on the button at the bottom of the page or go to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/createForm
              + Admins can select which application they would like to create a form for (MyZou would be an example)
              + They create forms by designating roles for different security levels and what they let you view/update.
-        * The admin can search all users submitted applications. This is implemented on the admin page but not well documented. It is a blank unlabeled text input.
-             + Ex: type 103 in the search bar to see all of user 103's form submissions
-             + You can click on the results to get a pdf
+        * The admin can search all users submitted applications. 
+             + Ex: type 103 in the search bar to see all of user 103's form submissions and bio data.
+             + You can click on the form results to generate a .pdf
     + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
         * The employer can view forms made by applicants in their department (opens them in a pdf view)
+    + Login to mySQL to view the log
+        * From the command line navigate to /home/ateam/A-Team.cloudapp.net/public_html/testProject/CS4320-ATeam/ and enter "mysql -u root -p -h localhost testAuth" then use the password "Ateam4320"
+        * Once inside mySQL command line type "select * from log where SSO = 103;" and you will be able to view all logged actions. Replace "103" with whatever user you want to search for, or, you can type "select * from log" to view all logged actions.
