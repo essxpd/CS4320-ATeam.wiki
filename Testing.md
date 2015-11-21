@@ -81,6 +81,10 @@
   * Tested that clicking "Home" you are still sent back to the admin home page.
   * Tested that the correct users data is returned from the database when searching for a user.
   * Tested that when a invalid user is searched an error message is returned.
+  * Tested that only employer-approved forms are viewable in the "forms to approve" section
 * Employer
   * Tested that only employers are able to access the employer page.
   * Tested that clicking "Home" takes you back to the employer page.
+  * Tested that only forms that the employer should have access to and haven't yet approved are viewable in the forms-to-be-approved section.
+* Print PDF
+  * Tested that approval status shows correctly.
