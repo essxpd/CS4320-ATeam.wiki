@@ -80,7 +80,10 @@
     * Admin
   + Username: 102, Password: Ateam4320
     * Employer-User
-
+  + Username: 104, Password: Ateam4320
+    * Employer in journalism department
+  + Username: 105, Password: Ateam4320
+    * Applicant in journalism department
 - Login page can be viewed here
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
         * This is currently in the middle of a regression test.
