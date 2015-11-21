@@ -67,6 +67,10 @@
 ## Sprint 3
 
 * Sprint 1 & 2 Testing still applies... Plus...
+* General
+  * Tested that website loads correctly in FireFox.
+  * Tested that website loads correctly in Google Chrome.
+  * Tested that website loads correctly in Safari.
 * Login
   * Tested that when an incorrect username or password is entered you are not sent to auth.php
   * Tested that you are not able to login with anything other than a valid users account.
