@@ -12,6 +12,13 @@
 
 ***
 
+## Backlog from Sprint 2
+
+1. Copy security access level portion of form - see #6 & #7
+2. Admin forms - see #6 in milestone targets.
+
+***
+
 ## Sprint 3 Milestone Targets
 1. Routing after login based on security level - Jeremy
    + (https://github.com/essxpd/CS4320-ATeam/commit/8ed1e8d63228dd791e193705c10d18fb15350d8e)
@@ -31,15 +38,18 @@
        + https://github.com/essxpd/CS4320-ATeam/commit/1eb70ad66dca29cc1d95b96d9ab3dcd1e8663f2d
    + Accept/reject employer-approved forms - Jeremy/Cody
        + https://github.com/essxpd/CS4320-ATeam/commit/8a307cc9bf7e8b3e368b63f2d68f6792d89dc7ea
+       + https://github.com/essxpd/CS4320-ATeam/commit/6832e7101a2417957bdad15922a4f6ecf1ff7ac2
 7. Employer page
    + Accept/reject submitted forms - Jeremy/Cody
        + https://github.com/essxpd/CS4320-ATeam/commit/8a307cc9bf7e8b3e368b63f2d68f6792d89dc7ea
+       + https://github.com/essxpd/CS4320-ATeam/commit/6832e7101a2417957bdad15922a4f6ecf1ff7ac2
 8. Unit Testing
    + w/ QUnit (https://qunitjs.com/) - Mitch
 9. Styling, Final Touches - Martha
    + https://github.com/essxpd/CS4320-ATeam/commit/8f990a86b13e45ea97c8a7dd1f84fd8098c19dbc
 10. Form Page - Martha
    + Check for blank form. Reject if only bio-data.
+       + Backlogged to Thanksgiving Break
    + Back button (maybe on other pages too)
        + https://github.com/essxpd/CS4320-ATeam/commit/8f990a86b13e45ea97c8a7dd1f84fd8098c19dbc
 11. Better error reporting - Chris
@@ -51,6 +61,7 @@
    + SysAdmin Page: [TBD]
 13. Party button - Martha
    + https://github.com/essxpd/CS4320-ATeam/commit/c433735febb96f98083baac2fd12b1b1a566ba76
+
 ***
 
 ## Testing
