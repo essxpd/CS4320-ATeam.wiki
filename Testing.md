@@ -63,3 +63,20 @@
   * Tested the CSS using Chrome's Developer Tools. Tested on various sites to make sure CSS was functional, and started working on scaling the new features to suit mobile layouts. However, this feature has not been fully implemented, and will continue to be fleshed out until everything is working properly during Sprint 3.
   * Again, worked predominantly in Bracket's 'Live Demo' feature to monitor CSS changes. 
   * Near the end of Sprint 3, a user demo group (aka people who haven't seen the webpage before) will be brought to test the site and its functionality.
+
+## Sprint 3
+
+* Sprint 1 & 2 Testing still applies... Plus...
+* Login
+  * Tested that when an incorrect username or password is entered you are not sent to auth.php
+  * Tested that you are not able to login with anything other than a valid users account.
+  * Tested that you are not able to manually redirect to any other page without logging in.
+* Admin
+  * Tested that only admins are able to access the admin page.
+  * Tested that when an admin signs in they are sent to the admin home page.
+  * Tested that clicking "Home" you are still sent back to the admin home page.
+  * Tested that the correct users data is returned from the database when searching for a user.
+  * Tested that when a invalid user is searched an error message is returned.
+* Employer
+  * Tested that only employers are able to access the employer page.
+  * Tested that clicking "Home" takes you back to the employer page.
