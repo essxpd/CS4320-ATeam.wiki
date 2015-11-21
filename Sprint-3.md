@@ -114,4 +114,4 @@
     + Login to mySQL to view the log
         * From the command line navigate to /home/ateam/A-Team.cloudapp.net/public_html/testProject/CS4320-ATeam/ and enter "mysql -u root -p -h localhost testAuth" then use the password "Ateam4320"
         * Once inside mySQL command line type "select * from log where SSO = 103;" and you will be able to view all logged actions. Replace "103" with whatever user you want to search for, or, you can type "select * from log;" to view all logged actions.
-        * http://a-team.cloudapp.net/testProject/CS4320-ATeam/testing to see the QUnit Testing
+    + http://a-team.cloudapp.net/testProject/CS4320-ATeam/testing to see the QUnit Testing
