@@ -82,6 +82,8 @@
   * Tested that the correct users data is returned from the database when searching for a user.
   * Tested that when a invalid user is searched an error message is returned.
   * Tested that only employer-approved forms are viewable in the "forms to approve" section
+  * Tested that Create new form button will always redirect correctly, no matter what user it is.
+  * Tested that form edit and remove buttons are applied to the right data
 * Employer
   * Tested that only employers are able to access the employer page.
   * Tested that clicking "Home" takes you back to the employer page.
@@ -89,3 +91,5 @@
 * Print PDF
   * Verified that forms are showing up in PDFs correctly.
   * Tested that approval status shows correctly.
+* Form Submission
+  * Tested that security levels are loaded when the application is chosen 
