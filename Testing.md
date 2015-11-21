@@ -93,3 +93,6 @@
   * Tested that approval status shows correctly.
 * Form Submission
   * Tested that security levels are loaded when the application is chosen 
+* QUnit
+  * Implemented QUnit for unit testing scenarios (from the creators of jQuery)
+  * Tests for MongoDB return integrity using XHR
