@@ -20,10 +20,13 @@
 3. Formating PDF - Jeremy/Martha
    + (https://github.com/essxpd/CS4320-ATeam/commit/8ed1e8d63228dd791e193705c10d18fb15350d8e)
 4. Incorporating new admin-created forms - Evan/Mitch
+   + https://github.com/essxpd/CS4320-ATeam/commit/10ee35847ad8ca593dddd5c1601c9ca0d033bb24
+   + https://github.com/essxpd/CS4320-ATeam/commit/31caf732113c1a3b7e0017259462a6e9dc097d62
 5. Logger - Chris
    + https://github.com/essxpd/CS4320-ATeam/commit/63ca00825a98d1312d3dfa295c6a7ccdcb1c8ee0
 6. Flesh out admin page
    + Edit/remove existing forms - Evan
+       + https://github.com/essxpd/CS4320-ATeam/commit/31caf732113c1a3b7e0017259462a6e9dc097d62
    + Search functionality - Chris
        + https://github.com/essxpd/CS4320-ATeam/commit/1eb70ad66dca29cc1d95b96d9ab3dcd1e8663f2d
    + Accept/reject employer-approved forms - Jeremy/Cody
