@@ -87,4 +87,5 @@
   * Tested that clicking "Home" takes you back to the employer page.
   * Tested that only forms that the employer should have access to and haven't yet approved are viewable in the forms-to-be-approved section.
 * Print PDF
+  * Verified that forms are showing up in PDFs correctly.
   * Tested that approval status shows correctly.
