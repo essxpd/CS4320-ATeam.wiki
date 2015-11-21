@@ -93,10 +93,11 @@
              + Inside the form, the remainder of the user's bio data is printed at the top to be submitted along with the user's responses.
              + Once submitted, the data is inserted into the MongoDB and the user is redirected back to the landing page where they can view their most recent submission. The submission list is sorted by date.
              + If you click on one of the previous submissions, you will be redirected to a PDF version of the document (currently very simplified) to print/download.
+             + You must select which application you are requesting a form for and based on which application is selected, different security levels will be shown.
         * If the user's FERPA score is below 85 then that link will, instead, be to take the FERPA quiz again.
-    + The Admin User is not default and can only currently be visited by going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/admin (Not currently restricted to non-admin. Work in progress!)
+    + Log in as user 101 to view the admin page
         * The admin can edit/remove created forms
-             + Currently these are just stubs.
+             + Please don't remove the MyZou forms or else we will have to reload them
         * The admin can create new forms
              + Either click on the button at the bottom of the page or go to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/createForm
              + Admins can select which application they would like to create a form for (MyZou would be an example)
