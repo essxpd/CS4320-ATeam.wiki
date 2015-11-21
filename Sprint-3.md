@@ -91,7 +91,7 @@
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/
         * It is successfully passing "real" data back and forth to a MongoDB
         * User "bio" data is being retrieved from a MySQL database
-    + The normal user landing page greets the user and displays their FERPA score plus their previously submitted forms
+    + The normal user landing page greets the user and displays their FERPA score plus their previously submitted forms. Click on the text, "Forms Listed by Date Submitted," to toggle the accordion drop-down.
         * By clicking on the fill out form button the user can fill in a new SiS form.
              + Inside the form, the remainder of the user's bio data is printed at the top to be submitted along with the user's responses.
              + Once submitted, the data is inserted into the MongoDB and the user is redirected back to the landing page where they can view their most recent submission. The submission list is sorted by date.
