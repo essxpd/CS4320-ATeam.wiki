@@ -40,7 +40,7 @@
        + https://github.com/essxpd/CS4320-ATeam/commit/8f990a86b13e45ea97c8a7dd1f84fd8098c19dbc
 11. Better error reporting - Chris
    + Give user better feedback on mistakes/error
-   + https://github.com/essxpd/CS4320-ATeam/commit/d2715446cef8725c0e1474cc013cfdcac116e1e9
+       + https://github.com/essxpd/CS4320-ATeam/commit/d2715446cef8725c0e1474cc013cfdcac116e1e9
 12. If done with all of the above:
    + E-signatures: [TBD]
    + Additional cosmetic work: [TBD]
