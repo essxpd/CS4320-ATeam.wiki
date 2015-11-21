@@ -86,7 +86,6 @@
     * Applicant in Journalism department
 - Login page can be viewed here
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
-        * This is currently in the middle of a regression test.
 - Main Document can be viewed here (Applicant/Normal User is the default currently)
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/
         * It is successfully passing "real" data back and forth to a MongoDB
@@ -110,6 +109,7 @@
              + You can click on the form results to generate a .pdf
     + The Employer user can be found by logging in with user 102 (automatically redirects to that page) or going to http://a-team.cloudapp.net/testProject/CS4320-ATeam/#/employer (Not currently restricted to non-employer. WIP)
         * The employer can view forms made by applicants in their department (opens them in a pdf view)
+        * The employer can choose to approve these forms, removing them from this list. It is then viewable on the admin page where they can then choose to approve it. The approval status is added to the pdf page for print.
     + Login to mySQL to view the log
         * From the command line navigate to /home/ateam/A-Team.cloudapp.net/public_html/testProject/CS4320-ATeam/ and enter "mysql -u root -p -h localhost testAuth" then use the password "Ateam4320"
         * Once inside mySQL command line type "select * from log where SSO = 103;" and you will be able to view all logged actions. Replace "103" with whatever user you want to search for, or, you can type "select * from log;" to view all logged actions.
