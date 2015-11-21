@@ -81,9 +81,9 @@
   + Username: 102, Password: Ateam4320
     * Employer-User
   + Username: 104, Password: Ateam4320
-    * Employer in journalism department
+    * Employer in Journalism department
   + Username: 105, Password: Ateam4320
-    * Applicant in journalism department
+    * Applicant in Journalism department
 - Login page can be viewed here
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
         * This is currently in the middle of a regression test.
@@ -112,4 +112,4 @@
         * The employer can view forms made by applicants in their department (opens them in a pdf view)
     + Login to mySQL to view the log
         * From the command line navigate to /home/ateam/A-Team.cloudapp.net/public_html/testProject/CS4320-ATeam/ and enter "mysql -u root -p -h localhost testAuth" then use the password "Ateam4320"
-        * Once inside mySQL command line type "select * from log where SSO = 103;" and you will be able to view all logged actions. Replace "103" with whatever user you want to search for, or, you can type "select * from log" to view all logged actions.
+        * Once inside mySQL command line type "select * from log where SSO = 103;" and you will be able to view all logged actions. Replace "103" with whatever user you want to search for, or, you can type "select * from log;" to view all logged actions.
