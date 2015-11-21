@@ -81,10 +81,6 @@
     * Admin
   + Username: 102, Password: Ateam4320
     * Employer-User
-  + Username: 104, Password: Ateam4320
-    * Employer in Journalism department
-  + Username: 105, Password: Ateam4320
-    * Applicant in Journalism department
 - Login page can be viewed here
     + http://a-team.cloudapp.net/testProject/CS4320-ATeam/login.php
 - Main Document can be viewed here (Applicant/Normal User is the default currently)
